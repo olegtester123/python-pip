@@ -1,1 +1,11 @@
-requests>=2.31.0
+  - django==1.11.15 → CVE-2019-19844 (account takeover), CVE-2020-7471 (SQLi)
+  - pyyaml==3.12 → CVE-2017-18342 (arbitrary code execution via yaml.load)                          
+  - pycrypto==2.6.1 → CVE-2013-7459 (RCE in ElGamal), package is also abandoned
+  - jinja2==2.10 → CVE-2019-10906, CVE-2020-28493                                                   
+  - flask==0.12.2 → CVE-2018-1000656 (DoS)                                                          
+  - werkzeug==0.14.1 → CVE-2019-14806, CVE-2023-25577                                               
+  - requests==2.19.1 → CVE-2018-18074 (creds leak via redirects)                                    
+  - urllib3==1.24 → CVE-2019-11324, CVE-2020-26137                                                  
+  - paramiko==2.4.1 → CVE-2018-7750 (auth bypass)                                                   
+  - pillow==5.0.0 → multiple buffer overflows                                                       
+  - cryptography==2.2.2 → CVE-2018-10903 (GCM tag forgery)  
